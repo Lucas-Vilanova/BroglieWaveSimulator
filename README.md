@@ -55,3 +55,7 @@ I actually made this for my school's science fair, so I could show people how to
 Experimental educational project, already completed.
 
 Further improvements to the visualization, interface and mathematical representation are not planned, unless I need to use the project for something else.
+
+## Screenshots
+
+![DeBroglieImage](broglie-screenshot1.png)
