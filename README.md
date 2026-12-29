@@ -4,6 +4,8 @@ An interactive Python simulation designed to visualize the wave nature of matter
 
 The project explores the relationship between wavelength, momentum and wave behavior through a dynamic graphical representation.
 
+DISCLAIMER: THE CODE IS MOSTLY IN BRAZILIAN PORTUGUESE
+
 ## Features
 
 - Interactive wave visualization.
