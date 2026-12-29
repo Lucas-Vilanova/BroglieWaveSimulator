@@ -6,6 +6,13 @@ The project explores the relationship between wavelength, momentum and wave beha
 
 DISCLAIMER: THE CODE IS MOSTLY IN BRAZILIAN PORTUGUESE
 
+## Installation
+
+Extract the files and open the project folder in VSCode. Make sure both Python scripts are in the same folder.
+
+Make sure you have Python in your computer and install 'customtkinter'. It's the library I used for the graphics.
+Last but not least, run integrar.py.
+
 ## Features
 
 - Interactive wave visualization.
@@ -40,13 +47,13 @@ The equation describes the wave nature based on the particle it's related to.
 The simulation also explores the relationship between the particle's velocity and the wave's phase velocity, using v phase = c² / v.
 
 
-The phase velocity of a de Broglie wave can actually be faster than the speed of light, because of this last relation. But it dosen't break any laws of physics, since its phase speed is not the speed that information or energy is being transported.
+The phase velocity of a de Broglie wave can actually be faster than the speed of light, because of this last relation. But it doesn't break any laws of physics, since its phase velocity is not the speed that information or energy is being transported.
 
 ## Technologies
 
 - **Python** — Main programming language.
 - **Tkinter / CustomTkinter** — Graphical user interface.
-- **Mathematics** — Wave functions, logarithms and scientific notation.
+- **Some old and good Mathematics (:** — Wave functions, logarithms and scientific notation.
 
 ## Project Goals
 
