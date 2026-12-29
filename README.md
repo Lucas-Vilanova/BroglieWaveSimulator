@@ -26,7 +26,7 @@ Where:
 
 - λ is the de Broglie wavelength.
 
-- 
+  
 - h is the Planck constant. (6.62607015 * 10^-34 J*s)
 
 
