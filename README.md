@@ -17,30 +17,41 @@ The project explores the relationship between wavelength, momentum and wave beha
 
 The simulation is based on the de Broglie wavelength equation:
 
-\[
-\lambda = \frac{h}{p}
-\]
+
+λ = h/p
+
 
 Where:
 
-- \(\lambda\) is the de Broglie wavelength.
-- \(h\) is the Planck constant.
-- \(p\) is the particle's momentum.
 
-The equation describes the wave nature associated with matter.
+- λ is the de Broglie wavelength.
+
+- 
+- h is the Planck constant. (6.62607015 * 10^-34 J*s)
+
+
+- p is the particle's momentum.
+
+
+The equation describes the wave nature based on the particle it's related to.
+
+The simulation also explores the relationship between the particle's velocity and the wave's phase velocity, using v phase = c² / v.
+
+
+The phase velocity of a de Broglie wave can actually be faster than the speed of light, because of this last relation. But it dosen't break any laws of physics, since its phase speed is not the speed that information or energy is being transported.
 
 ## Technologies
 
 - **Python** — Main programming language.
 - **Tkinter / CustomTkinter** — Graphical user interface.
-- **Mathematics** — Wave functions, scaling and scientific notation.
+- **Mathematics** — Wave functions, logarithms and scientific notation.
 
 ## Project Goals
 
-I actually made this for my school's science fair, so i could show people how to visuallize such an important concept of Quantum Physics.
+I actually made this for my school's science fair, so I could show people how to visualize such an important concept of quantum physics.
 
 ## Project Status
 
-Experimental educational project, already done.
+Experimental educational project, already completed.
 
 Further improvements to the visualization, interface and mathematical representation are not planned, unless I need to use the project for something else.
